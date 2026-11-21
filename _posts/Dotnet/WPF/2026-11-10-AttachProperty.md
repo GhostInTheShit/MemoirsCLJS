@@ -1,3 +1,7 @@
+---
+date: 2026-11-10
+---
+
 # AttachProperty
 
 `propa` 快捷键

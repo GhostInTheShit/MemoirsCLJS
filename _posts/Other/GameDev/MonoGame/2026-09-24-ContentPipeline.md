@@ -1,5 +1,6 @@
 ---
-categories: Monogame
+date: 2026-09-24
+categories: MonoGame
 ---
 
 # Content Pipeline

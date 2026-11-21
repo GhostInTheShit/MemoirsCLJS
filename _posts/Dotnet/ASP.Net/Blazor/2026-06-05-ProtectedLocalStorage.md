@@ -1,3 +1,7 @@
+---
+date: 2026-06-05
+---
+
 # ProtectedLocalStorage
 
 Blaozr提供的浏览器LocalStorage类.

@@ -1,3 +1,7 @@
+---
+date: 2026-06-05
+---
+
 # NavigationManager
 
 直接从依赖注入里面得到

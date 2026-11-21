@@ -1,3 +1,7 @@
+---
+date: 2026-05-28
+---
+
 # BootstrapBlazor
 
 `BootstrapBlazor` Blazor 的 Bootstrap 风格UI

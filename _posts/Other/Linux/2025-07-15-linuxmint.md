@@ -1,5 +1,6 @@
 ---
-categories: linux
+date: 2025-07-15
+categories: Linux
 --- 
 
 # linuxmint

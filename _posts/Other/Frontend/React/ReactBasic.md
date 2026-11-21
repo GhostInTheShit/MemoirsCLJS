@@ -1,5 +1,5 @@
 ---
-categories:React
+categories: React
 ---
 
 # React 基础

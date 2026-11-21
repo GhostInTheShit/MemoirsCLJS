@@ -1,3 +1,7 @@
+---
+date: 2026-03-24
+---
+
 # Resources 资源
 
 StaticResource 静态资源,加载后不会被改变

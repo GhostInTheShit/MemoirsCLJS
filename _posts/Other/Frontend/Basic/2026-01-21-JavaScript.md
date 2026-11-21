@@ -1,5 +1,6 @@
 ---
-categories: js
+date: 2026-01-21
+categories: JavaScript
 ---
 
 # JavaScript

@@ -1,3 +1,7 @@
+---
+date: 2026-10-20
+---
+
 # TransactionScope
 
 事务回滚

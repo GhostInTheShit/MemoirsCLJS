@@ -1,5 +1,6 @@
 ---
-categories: linux 
+date: 2025-08-22
+categories: Linux
 ---
 
 # Windows和linux双系统
