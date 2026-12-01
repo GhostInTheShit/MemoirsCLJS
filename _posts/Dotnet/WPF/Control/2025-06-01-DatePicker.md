@@ -12,6 +12,11 @@ SelectedDate 选择日期,已经预选了一个
 SelectedDateFormat 格式
 
 BlackoutDates 排除日期
+
+`IsDropDownOpen` 默认下拉打开
+
+`SelectedDateChanged` 选择日期的变动
+
 ```xml
 <DatePicker>
         <DatePicker.BlackoutDates>
